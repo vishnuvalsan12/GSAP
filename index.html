@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProGain Protein</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>ProXtein</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Boost Your Strength  
+      Build Your Body</h2>
+      <p>Premium protein designed to help you gain muscle, recover faster, and stay energized.</p>
+    </div>
+    <img src="https://img.freepik.com/free-photo/protein-gym_23-2151980061.jpg?semt=ais_incoming&w=740&q=80">
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+  <h2>Our Best Products</h2>
+
+  <div class="product-box">
+
+    <div class="card">
+      <img src="https://www.silkrute.com/images/detailed/3163/61o2TCTJLxL.jpg" alt="Whey Protein">
+      <h3>Whey Protein</h3>
+      <p>Fast digestion. Premium quality.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images-eu.ssl-images-amazon.com/images/I/719sUid5MjL._AC_UL600_SR600,600_.jpg" alt="Mass Gainer">
+      <h3>Mass Gainer</h3>
+      <p>High calorie for serious growth.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn01.pharmeasy.in/dam/products_otc/O40517/nutrabay-wellness-vegan-plant-protein-powder-superfoods-rich-chocolate-1kg-2-1737940488.jpg?dim=400x0&dpr=1&q=100" alt="Vegan Protein">
+      <h3>Vegan Protein</h3>
+      <p>Plant powered clean protein.</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>ProXtein is a premium fitness nutrition brand created to help athletes and fitness lovers improve performance, build muscle, and stay healthy. Our protein powders are made using clean ingredients and advanced scientific formulations.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      📞 +91 98765 43210 <br>
+      📧 support@ProXtein.com <br>
+      📍 Kochi, Kerala, India
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 ProGain Nutrition. All rights reserved.
+  </footer>
+
+  <!-- GSAP ANIMATIONS -->
+  <script>
+    gsap.from("header", { y: -60, opacity: 0, duration: 1 });
+
+    gsap.from(".hero-text h2", { x: -100, opacity: 0, duration: 1 });
+    gsap.from(".hero-text p", { x: -100, opacity: 0, delay: 0.3, duration: 1 });
+    gsap.from(".hero img", { scale: 0.5, opacity: 0, duration: 1.5 });
+
+    // Product animation
+    gsap.from(".card", {
+      scrollTrigger: {
+        trigger: ".products",
+        start: "top 100%",
+      },
+      opacity: 1,
+      y: 100,
+      duration: 1,
+      stagger: 0.3
+    });
+
+    // About fade-in
+    gsap.from(".about", {
+      scrollTrigger: {
+        trigger: ".about",
+        start: "top 85%",
+      },
+      opacity: 0,
+      y: 120,
+      duration: 1
+    });
+
+    // Contact fade-in
+    gsap.from(".contact", {
+      scrollTrigger: {
+        trigger: ".contact",
+        start: "top 85%",
+      },
+      opacity: 0,
+      y: 120,
+      duration: 1
+    });
+  </script>
+
+</body>
+</html>

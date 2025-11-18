@@ -1,0 +1,167 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0e0e0e;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+      width: 100%;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: #000000;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00ff73;
+    }
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #222;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 40px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+}
+
+/* HERO SECTION */
+.hero {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.hero img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 80px 40px;
+  background: #fff;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* FIXED CODE — FLEXBOX */
+.product-box {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;   /* VERY IMPORTANT */
+}
+
+/* CARDS */
+.card {
+  width: 280px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 10.s ease;
+}
+
+.card img {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* ABOUT */
+.about, .contact {
+  padding: 70px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
